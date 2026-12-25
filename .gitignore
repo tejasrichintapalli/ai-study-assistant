@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local vector database, OCR cache & per-session data
+data/chroma_db/
+chroma_db/
+data/ocr_cache/
+data/sessions/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
